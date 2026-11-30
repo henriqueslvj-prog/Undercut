@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "Undercut",
-    "slug": "undercut",
+    "slug": "undercutapp",
     "scheme": "undercut",
     "version": "0.1.0",
     "orientation": "portrait",
@@ -35,7 +35,7 @@
     "experiments": {
       "typedRoutes": false
     },
-    "owner": "jhenri7",
+    "owner": "jhenri7s-team",
     "runtimeVersion": {
       "policy": "appVersion"
     },
