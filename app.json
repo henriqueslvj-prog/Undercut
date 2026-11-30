@@ -28,9 +28,24 @@
       "bundler": "metro",
       "favicon": "./assets/images/icon.png"
     },
-    "plugins": ["expo-router", "expo-font"],
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
     "experiments": {
       "typedRoutes": false
+    },
+    "owner": "jhenri7",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/13df8ff4-866b-418e-8d78-36316b8ca5e3"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "13df8ff4-866b-418e-8d78-36316b8ca5e3"
+      }
     }
   }
 }
